@@ -10,3 +10,4 @@
 
 * Remote updates
 * Configure through Wifi Hotspot instead of source
+* Output Control
